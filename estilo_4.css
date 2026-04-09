@@ -1,0 +1,59 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Barra superior negra */
+.top {
+    height: 110px;
+    background-color: black;
+}
+
+/* Barra roja */
+.barra {
+    height: 60px;
+    background: linear-gradient(to right, #ff5f5f, #b30000);
+    border-bottom: 2px solid black;
+}
+
+/* Contenedor principal */
+.contenedor {
+    display: flex;
+    height: calc(100vh - 180px); /* ajusta altura total */
+}
+
+/* Columna verde */
+.verde {
+    width: 20%;
+    background-color: #a8d65f;
+    border: 2px solid black;
+}
+
+/* Bloque azul */
+.azul {
+    width: 50%;
+    background-color: #5b8fdc;
+    border: 2px solid black;
+}
+
+/* Contenedor morado */
+.morado-contenedor {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Bloques morados */
+.morado {
+    flex: 1;
+    background-color: #8e6bbf;
+    border: 3px solid black;
+}
+
+/* Footer naranja */
+.footer {
+    height: 80px;
+    background: linear-gradient(to right, orange, darkorange);
+    border-top: 2px solid black;
+}

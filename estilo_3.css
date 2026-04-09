@@ -1,0 +1,50 @@
+/* Quitamos márgenes del navegador */
+body {
+    margin: 0;
+}
+
+/* Contenedor principal en fila */
+.contenedor {
+    display: flex; /* Divide en columnas */
+    height: 100vh; /* Altura completa de la pantalla */
+}
+
+/* Columna izquierda */
+.izquierda {
+    flex: 1;
+    display: flex;
+    flex-direction: column; /* Divide verticalmente */
+}
+
+/* Columna central */
+.centro {
+    flex: 2;
+    background: linear-gradient(purple, #8e44ad);
+    border: 3px solid black;
+}
+
+/* Columna derecha */
+.derecha {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Bloques de colores */
+.azul {
+    flex: 3;
+    background: linear-gradient(#5dade2, #2e86c1);
+    border: 3px solid black;
+}
+
+.rojo {
+    flex: 3;
+    background: linear-gradient(#ff6b6b, #c0392b);
+    border: 3px solid black;
+}
+
+.naranja {
+    flex: 1;
+    background: linear-gradient(#f5b041, #e67e22);
+    border: 3px solid black;
+}

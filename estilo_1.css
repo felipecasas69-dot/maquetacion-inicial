@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    color: white;
+}
+
+/* HEADER azul */
+.header {
+    margin: 0;
+    height: 200px;
+    background: #1e90ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Barra roja */
+.caja-roja{
+    height: 50px;
+    background: #ff4500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Sección principal morada */
+.caja-morada{
+    height: 600px;
+    background: #9370db;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Pie de pagina naranja */
+.caja-naranja{
+    height: 80px;
+    background: #ff8c00;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

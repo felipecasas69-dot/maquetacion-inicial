@@ -1,0 +1,35 @@
+body{
+    margin: 0;
+}
+
+
+.header {
+    height: 200px;
+    background: #1e90ff;
+    width: 100%; 
+}
+
+
+.contenedor {
+    display: flex;  
+}
+
+
+.columnas-lados{
+    background-color: purple;
+    height: 700px;
+    flex: 1; 
+}
+
+
+.centro{
+    background-color: red;
+    height: 700px;
+    flex: 1;
+}
+
+
+.caja-naranja{
+    height: 100px;
+    background-color: orange;
+}
